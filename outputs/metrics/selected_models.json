@@ -1,0 +1,161 @@
+{
+  "monthly_total": {
+    "model": "SARIMA",
+    "extra": {
+      "order": [
+        0,
+        1,
+        1
+      ],
+      "seasonal_order": [
+        0,
+        1,
+        1,
+        12
+      ]
+    },
+    "holdout_metrics": {
+      "MAE": 13004.25,
+      "RMSE": 15491.85,
+      "WMAPE_pct": 21.28,
+      "MAPE_pos_pct": 25.73,
+      "Bias": 1427.96,
+      "Coverage_80_pct": 66.7,
+      "Coverage_95_pct": 75.0
+    },
+    "future_horizon": "2019-01 to 2019-06",
+    "future_6m_expected_usd": 346124.39,
+    "future_6m_low_80_usd": 225401.58,
+    "future_6m_high_80_usd": 466847.2,
+    "future_6m_low_95_usd": 161494.79,
+    "future_6m_high_95_usd": 530753.99
+  },
+  "weekly_total": {
+    "model": "RidgeCalendar",
+    "extra": {
+      "alpha": 0.7498942093324558
+    },
+    "holdout_metrics": {
+      "MAE": 4669.82,
+      "RMSE": 6209.74,
+      "WMAPE_pct": 21.7,
+      "MAPE_pos_pct": 21.35,
+      "Bias": -2146.53,
+      "Coverage_80_pct": 66.7,
+      "Coverage_95_pct": 91.7
+    },
+    "future_horizon": "2019-01-06 to 2019-03-24",
+    "future_12w_expected_usd": 136572.82,
+    "future_12w_low_80_usd": 46739.32,
+    "future_12w_high_80_usd": 226406.31
+  },
+  "categories": {
+    "Technology": {
+      "model": "RidgeCalendar",
+      "holdout_metrics": {
+        "model": "RidgeCalendar",
+        "MAE": 7075.0,
+        "RMSE": 9914.82,
+        "WMAPE_pct": 31.24,
+        "MAPE_pos_pct": 36.32,
+        "Bias": -3126.01,
+        "Coverage_80_pct": 75.0,
+        "Coverage_95_pct": 83.3
+      },
+      "future_6m_total_usd": 121839.68
+    },
+    "Furniture": {
+      "model": "SeasonalNaive",
+      "holdout_metrics": {
+        "model": "SeasonalNaive",
+        "MAE": 3747.03,
+        "RMSE": 4473.38,
+        "WMAPE_pct": 20.88,
+        "MAPE_pos_pct": 24.05,
+        "Bias": -1373.82,
+        "Coverage_80_pct": 91.7,
+        "Coverage_95_pct": 100.0
+      },
+      "future_6m_total_usd": 68755.92
+    },
+    "Office Supplies": {
+      "model": "HoltWinters",
+      "holdout_metrics": {
+        "model": "HoltWinters",
+        "MAE": 5992.48,
+        "RMSE": 8269.11,
+        "WMAPE_pct": 29.22,
+        "MAPE_pos_pct": 28.65,
+        "Bias": -5284.25,
+        "Coverage_80_pct": 75.0,
+        "Coverage_95_pct": 75.0
+      },
+      "future_6m_total_usd": 81571.79
+    }
+  },
+  "reconciliation_test": {
+    "direct_sum_usd": 750350.76,
+    "bottom_up_sum_usd": 615806.32,
+    "gap_usd": -134544.44,
+    "gap_pct": -17.93,
+    "direct_test_WMAPE_pct": 21.28,
+    "bottom_up_test_WMAPE_pct": 21.02,
+    "direct_test_MAE": 13004.25,
+    "bottom_up_test_MAE": 12840.71
+  },
+  "reconciliation_future": {
+    "direct_sum_usd": 346124.39,
+    "bottom_up_sum_usd": 272167.39,
+    "gap_usd": -73957.0,
+    "gap_pct": -21.37
+  },
+  "data_audit": {
+    "encoding_used": "utf-8-sig",
+    "raw_csv_rows_total": 10800,
+    "embedded_non_order_rows_split": 806,
+    "embedded_people_rows": 4,
+    "embedded_returns_rows": 800,
+    "raw_order_rows": 9994,
+    "cleaned_rows": 9993,
+    "duplicates_removed": 1,
+    "non_positive_sales_removed": 0,
+    "null_counts_raw": {
+      "postal_code": 11
+    },
+    "negative_profit_rows_retained": 1870,
+    "returned_order_lines": 800,
+    "returned_unique_orders": 296,
+    "returned_sales": 180504.28,
+    "return_rate_sales_pct": 7.86,
+    "p99_order_line_sales": 2481.94,
+    "high_value_order_lines_gt_p99_retained": 100,
+    "date_min": "2015-01-03",
+    "date_max": "2018-12-30",
+    "distinct_orders": 5009,
+    "distinct_customers": 793,
+    "total_sales": 2296919.49,
+    "net_sales_excl_returns": 2116415.21,
+    "total_profit": 286409.08,
+    "profit_margin_pct": 12.47,
+    "monthly_series": {
+      "freq": "MS",
+      "trimmed_first_month": false,
+      "trimmed_last_month": false,
+      "start_date": "2015-01-01",
+      "end_date": "2018-12-01",
+      "n_periods": 48,
+      "total_sales": 2296919.49
+    },
+    "weekly_series": {
+      "freq": "W-SUN",
+      "trim_partial_edges": true,
+      "first_complete_monday": "2015-01-05",
+      "last_complete_sunday": "2018-12-30",
+      "edge_rows_trimmed": 4,
+      "start_date": "2015-01-11",
+      "end_date": "2018-12-30",
+      "n_periods": 208,
+      "total_sales": 2296614.98
+    }
+  }
+}

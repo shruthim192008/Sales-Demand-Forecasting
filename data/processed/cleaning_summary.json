@@ -1,0 +1,49 @@
+{
+  "encoding_used": "utf-8-sig",
+  "raw_csv_rows_total": 10800,
+  "embedded_non_order_rows_split": 806,
+  "embedded_people_rows": 4,
+  "embedded_returns_rows": 800,
+  "raw_order_rows": 9994,
+  "cleaned_rows": 9993,
+  "duplicates_removed": 1,
+  "non_positive_sales_removed": 0,
+  "null_counts_raw": {
+    "postal_code": 11
+  },
+  "negative_profit_rows_retained": 1870,
+  "returned_order_lines": 800,
+  "returned_unique_orders": 296,
+  "returned_sales": 180504.28,
+  "return_rate_sales_pct": 7.86,
+  "p99_order_line_sales": 2481.94,
+  "high_value_order_lines_gt_p99_retained": 100,
+  "date_min": "2015-01-03",
+  "date_max": "2018-12-30",
+  "distinct_orders": 5009,
+  "distinct_customers": 793,
+  "total_sales": 2296919.49,
+  "net_sales_excl_returns": 2116415.21,
+  "total_profit": 286409.08,
+  "profit_margin_pct": 12.47,
+  "monthly_series": {
+    "freq": "MS",
+    "trimmed_first_month": false,
+    "trimmed_last_month": false,
+    "start_date": "2015-01-01",
+    "end_date": "2018-12-01",
+    "n_periods": 48,
+    "total_sales": 2296919.49
+  },
+  "weekly_series": {
+    "freq": "W-SUN",
+    "trim_partial_edges": true,
+    "first_complete_monday": "2015-01-05",
+    "last_complete_sunday": "2018-12-30",
+    "edge_rows_trimmed": 4,
+    "start_date": "2015-01-11",
+    "end_date": "2018-12-30",
+    "n_periods": 208,
+    "total_sales": 2296614.98
+  }
+}
